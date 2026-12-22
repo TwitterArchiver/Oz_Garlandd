@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1997644719908884480",
+    "conversation_id": "2109294773718905022",
+    "created_at": "2026-10-13T02:25:27.000Z",
+    "display_text_range": [
+      15,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T03:25:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109832862891438165"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1970336973853507584",
+          "start": 0,
+          "username": "qfngyng120047"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109832862891438165",
+    "in_reply_to_user_id": "1970336973853507584",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109719491848601608",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@qfngyng120047 🥺💔"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997644719908884480",
+        "conversation_id": "2109294773718905022",
+        "created_at": "2026-10-13T02:25:27.000Z",
+        "display_text_range": [
+          15,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T03:25:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109832862891438165"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1970336973853507584",
+              "start": 0,
+              "username": "qfngyng120047"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109832862891438165",
+        "in_reply_to_user_id": "1970336973853507584",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109719491848601608",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@qfngyng120047 🥺💔"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970336973853507584",
+        "conversation_id": "2109294773718905022",
+        "created_at": "2026-10-12T18:54:58.000Z",
+        "display_text_range": [
+          13,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T19:54:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109719491848601608"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1997644719908884480",
+              "start": 0,
+              "username": "Oz_Garlandd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109719491848601608",
+        "in_reply_to_user_id": "1997644719908884480",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109626433739858301",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Oz_Garlandd 可惜了没中呢喵"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-07T12:31:23.000Z",
+        "description": "✟解离大天使😇✟｜本质intj 概率会套皮｜哦哦滴｜艺术美感狂热｜称呼指代任意｜接受所有 认同所有 非必要不吵架🥺｜随缘回fo｜喜欢我就多多与我互动哦🥰｜不会主动维护关系..因为没有精力&能力维护..并不是不喜欢各位！君子之交淡如水嘛~｜超绝喜欢生物化学｜https://t.co/bv14LDsSaV",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gar1andd2",
+                "end": 151,
+                "expanded_url": "https://ngl.link/gar1andd2",
+                "start": 128,
+                "url": "https://t.co/bv14LDsSaV"
+              }
+            ]
+          }
+        },
+        "id": "1997644719908884480",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109832862891438165",
+        "name": "Gar1andd",
+        "pinned_tweet_id": "2062054686677663984",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997644719908884480/1775762468",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033981376060416000/VoTPyNwV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 439,
+          "following_count": 488,
+          "like_count": 35095,
+          "listed_count": 0,
+          "media_count": 495,
+          "tweet_count": 3216
+        },
+        "url": "",
+        "username": "Oz_Garlandd",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T03:58:53.000Z",
+        "description": "二次元爱好者｜三角洲行动大手子｜音游超级nb\n匿名提问箱：https://t.co/MWlSO4GWig\n欢迎大家互fo喵！",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E5%B3%B0%E6%A…",
+                "end": 52,
+                "expanded_url": "https://ngl.link/%E5%B3%B0%E6%A8%B1",
+                "start": 29,
+                "url": "https://t.co/MWlSO4GWig"
+              }
+            ]
+          }
+        },
+        "id": "1970336973853507584",
+        "is_identity_verified": false,
+        "location": "AZ3-仿星研究所",
+        "most_recent_tweet_id": "2109798160646525012",
+        "name": "七峰樱",
+        "pinned_tweet_id": "2109334701014167773",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970336973853507584/1759289179",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104905622840119296/ich7f6Gb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 182,
+          "following_count": 409,
+          "like_count": 6990,
+          "listed_count": 0,
+          "media_count": 70,
+          "tweet_count": 1119
+        },
+        "url": "",
+        "username": "qfngyng120047",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

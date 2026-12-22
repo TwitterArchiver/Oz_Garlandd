@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1997644719908884480",
+    "conversation_id": "2107834814435049696",
+    "created_at": "2026-10-07T16:27:01.000Z",
+    "display_text_range": [
+      15,
+      107
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T17:27:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107870319180480929"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2074025923972890624",
+          "start": 0,
+          "username": "loveurself723"
+        },
+        {
+          "end": 20,
+          "id": "1720665183188922368",
+          "start": 15,
+          "username": "grok"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107870319180480929",
+    "in_reply_to_user_id": "2074025923972890624",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107834814435049696",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "@loveurself723 @grok 请分析此账号的推文、个人资料和互动历史，并回答以下问题：\n\n性别：\n性取向：\n年龄：\n心理年龄：\n兴趣爱好：\n智商：\n形容此人的形容词：\n喜欢的东西5个：\n讨厌的东西5个："
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2107834814435049696].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2107834814435049696",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2107834814435049696"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997644719908884480",
+        "conversation_id": "2107834814435049696",
+        "created_at": "2026-10-07T16:27:01.000Z",
+        "display_text_range": [
+          15,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T17:27:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107870319180480929"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2074025923972890624",
+              "start": 0,
+              "username": "loveurself723"
+            },
+            {
+              "end": 20,
+              "id": "1720665183188922368",
+              "start": 15,
+              "username": "grok"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107870319180480929",
+        "in_reply_to_user_id": "2074025923972890624",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107834814435049696",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "@loveurself723 @grok 请分析此账号的推文、个人资料和互动历史，并回答以下问题：\n\n性别：\n性取向：\n年龄：\n心理年龄：\n兴趣爱好：\n智商：\n形容此人的形容词：\n喜欢的东西5个：\n讨厌的东西5个："
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-07T12:31:23.000Z",
+        "description": "✟解离大天使😇✟｜本质intj 概率会套皮｜哦哦滴｜艺术美感狂热｜称呼指代任意｜接受所有 认同所有 非必要不吵架🥺｜随缘回fo｜喜欢我就多多与我互动哦🥰｜不会主动维护关系..因为没有精力&能力维护..并不是不喜欢各位！君子之交淡如水嘛~｜超绝喜欢生物化学｜https://t.co/bv14LDsSaV",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gar1andd2",
+                "end": 151,
+                "expanded_url": "https://ngl.link/gar1andd2",
+                "start": 128,
+                "url": "https://t.co/bv14LDsSaV"
+              }
+            ]
+          }
+        },
+        "id": "1997644719908884480",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107870319180480929",
+        "name": "Gar1andd",
+        "pinned_tweet_id": "2062054686677663984",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997644719908884480/1775762468",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033981376060416000/VoTPyNwV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 428,
+          "following_count": 480,
+          "like_count": 34891,
+          "listed_count": 0,
+          "media_count": 485,
+          "tweet_count": 3169
+        },
+        "url": "",
+        "username": "Oz_Garlandd",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-06T07:02:34.000Z",
+        "description": "素质屌差\n瞎鸡巴发",
+        "id": "2074025923972890624",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106010781146054921",
+        "name": "0g4gbbbbb",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2074025923972890624/1790604774",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094278916764569601/gVjlVmEg_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 7,
+          "following_count": 35,
+          "like_count": 598,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 171
+        },
+        "url": "",
+        "username": "loveurself723",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2074224934159876096/aelorWHq_bigger.jpg",
+          "description": "SpaceXAI",
+          "url": "https://twitter.com/SpaceXAI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107870332157628624",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9147547,
+          "following_count": 4,
+          "like_count": 143,
+          "listed_count": 7755,
+          "media_count": 3989941,
+          "tweet_count": 139464953
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

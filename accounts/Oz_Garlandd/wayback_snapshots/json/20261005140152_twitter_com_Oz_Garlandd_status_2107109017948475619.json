@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1997644719908884480",
+    "conversation_id": "2107109017948475619",
+    "created_at": "2026-10-05T14:01:52.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T15:01:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107109017948475619"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2098055160480280576",
+          "start": 3,
+          "username": "Y_0102_Zero"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107109017948475619",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 18
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107059442172985796",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Y_0102_Zero: 虽然还没到50fo但马上50fo了所以我开一个抽奖贴 我是季屿/Shima 来找我玩！因为手边没有药了所以只能抽点米了🥺\n一等奖:绿中南海一包(折现20) 一份\n二等奖:10r 一份\n三等奖:5.2r 两份\n关注然后转赞评就好🥺 10.11开奖…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2107059429015502849",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT3HYxMbQAE3djN.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997644719908884480",
+        "conversation_id": "2107109017948475619",
+        "created_at": "2026-10-05T14:01:52.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T15:01:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107109017948475619"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2098055160480280576",
+              "start": 3,
+              "username": "Y_0102_Zero"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107109017948475619",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 18
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107059442172985796",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Y_0102_Zero: 虽然还没到50fo但马上50fo了所以我开一个抽奖贴 我是季屿/Shima 来找我玩！因为手边没有药了所以只能抽点米了🥺\n一等奖:绿中南海一包(折现20) 一份\n二等奖:10r 一份\n三等奖:5.2r 两份\n关注然后转赞评就好🥺 10.11开奖…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107059429015502849"
+          ]
+        },
+        "author_id": "2098055160480280576",
+        "conversation_id": "2107059442172985796",
+        "created_at": "2026-10-05T10:44:52.000Z",
+        "display_text_range": [
+          0,
+          135
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T11:44:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107059442172985796"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/CMOOIgLaTq",
+              "end": 159,
+              "expanded_url": "https://x.com/Y_0102_Zero/status/2107059442172985796/photo/1",
+              "media_key": "3_2107059429015502849",
+              "start": 136,
+              "url": "https://t.co/CMOOIgLaTq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107059442172985796",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107059429015502849"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 287,
+          "like_count": 24,
+          "quote_count": 0,
+          "reply_count": 17,
+          "retweet_count": 18
+        },
+        "reply_settings": "everyone",
+        "text": "虽然还没到50fo但马上50fo了所以我开一个抽奖贴 我是季屿/Shima 来找我玩！因为手边没有药了所以只能抽点米了🥺\n一等奖:绿中南海一包(折现20) 一份\n二等奖:10r 一份\n三等奖:5.2r 两份\n关注然后转赞评就好🥺 10.11开奖(贴上一张家里猫的睡颜照) https://t.co/CMOOIgLaTq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-07T12:31:23.000Z",
+        "description": "✟解离大天使😇✟｜本质intj 概率会套皮｜哦哦滴｜艺术美感狂热｜称呼指代任意｜接受所有 认同所有 非必要不吵架🥺｜随缘回fo｜喜欢我就多多与我互动哦🥰｜不会主动维护关系..因为没有精力&能力维护..并不是不喜欢各位！君子之交淡如水嘛~｜超绝喜欢生物化学｜https://t.co/bv14LDsSaV",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gar1andd2",
+                "end": 151,
+                "expanded_url": "https://ngl.link/gar1andd2",
+                "start": 128,
+                "url": "https://t.co/bv14LDsSaV"
+              }
+            ]
+          }
+        },
+        "id": "1997644719908884480",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107109017948475619",
+        "name": "Gar1andd",
+        "pinned_tweet_id": "2062054686677663984",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997644719908884480/1775762468",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033981376060416000/VoTPyNwV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 424,
+          "following_count": 474,
+          "like_count": 34761,
+          "listed_count": 0,
+          "media_count": 481,
+          "tweet_count": 3147
+        },
+        "url": "",
+        "username": "Oz_Garlandd",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-10T14:27:56.000Z",
+        "description": "もう二度と顔も見たくないってくらいに\n最低最悪な僕になれたかな？",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/shimakwaii",
+                "end": 23,
+                "expanded_url": "https://ngl.link/shimakwaii",
+                "start": 0,
+                "url": "https://t.co/pzP4rIUIMN"
+              }
+            ]
+          }
+        },
+        "id": "2098055160480280576",
+        "is_identity_verified": false,
+        "location": "幸せ？",
+        "most_recent_tweet_id": "2107074575339225540",
+        "name": "下手くそな恋も終わり",
+        "pinned_tweet_id": "2098065080181289460",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2098055160480280576/1790395497",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106409794399862784/AUs487VA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 67,
+          "following_count": 47,
+          "like_count": 8,
+          "listed_count": 0,
+          "media_count": 50,
+          "tweet_count": 152
+        },
+        "url": "https://t.co/pzP4rIUIMN",
+        "username": "Y_0102_Zero",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

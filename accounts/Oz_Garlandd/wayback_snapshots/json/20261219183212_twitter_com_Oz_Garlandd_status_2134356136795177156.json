@@ -1,0 +1,286 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1997644719908884480",
+    "conversation_id": "2134356136795177156",
+    "created_at": "2026-12-19T18:32:12.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-19T19:32:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2134356136795177156"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Oyama_Journal/…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/Oyama_Journal/status/2133931566141415689",
+          "start": 5,
+          "url": "https://t.co/dwhFIFjZav"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134356136795177156",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133931566141415689",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "无鸡之谈 https://t.co/dwhFIFjZav"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1485,
+        "media_key": "3_2133931540736512001",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ0_biSaEAEawTq.jpg",
+        "width": 1069
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997644719908884480",
+        "conversation_id": "2134356136795177156",
+        "created_at": "2026-12-19T18:32:12.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T19:32:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134356136795177156"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Oyama_Journal/…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/Oyama_Journal/status/2133931566141415689",
+              "start": 5,
+              "url": "https://t.co/dwhFIFjZav"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134356136795177156",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133931566141415689",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "无鸡之谈 https://t.co/dwhFIFjZav"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133931540736512001"
+          ]
+        },
+        "author_id": "2031216746502533120",
+        "conversation_id": "2133931566141415689",
+        "created_at": "2026-12-18T14:25:06.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T15:25:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133931566141415689"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/WkFO7CzLca",
+              "end": 26,
+              "expanded_url": "https://x.com/Oyama_Journal/status/2133931566141415689/photo/1",
+              "media_key": "3_2133931540736512001",
+              "start": 3,
+              "url": "https://t.co/WkFO7CzLca"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133931566141415689",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2133931540736512001"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 20,
+          "impression_count": 22386,
+          "like_count": 258,
+          "quote_count": 6,
+          "reply_count": 42,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "再见 https://t.co/WkFO7CzLca"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-07T12:31:23.000Z",
+        "description": "✟解离大天使😇✟｜本质intj 概率会套皮｜哦哦滴｜艺术美感狂热｜称呼指代任意｜接受所有 认同所有 非必要不吵架🥺｜随缘回fo｜喜欢我就多多与我互动哦🥰｜不会主动维护关系..因为没有精力&能力维护..并不是不喜欢各位！君子之交淡如水嘛~｜超绝喜欢生物化学｜https://t.co/bv14LDsSaV",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gar1andd2",
+                "end": 151,
+                "expanded_url": "https://ngl.link/gar1andd2",
+                "start": 128,
+                "url": "https://t.co/bv14LDsSaV"
+              }
+            ]
+          }
+        },
+        "id": "1997644719908884480",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2134356136795177156",
+        "name": "Gar1andd",
+        "pinned_tweet_id": "2062054686677663984",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997644719908884480/1775762468",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033981376060416000/VoTPyNwV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 435,
+          "following_count": 483,
+          "like_count": 36748,
+          "listed_count": 0,
+          "media_count": 579,
+          "tweet_count": 3494
+        },
+        "url": "",
+        "username": "Oz_Garlandd",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-10T03:53:28.000Z",
+        "description": "TG群\nhttps://t.co/TqCYNUO62Q\nDc交流群\nhttps://t.co/LUyYiEXLXn\n提问箱\nhttps://t.co/Sfk3xJ2Br8",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/Oyama_Journal",
+                "end": 27,
+                "expanded_url": "https://t.me/Oyama_Journal",
+                "start": 4,
+                "url": "https://t.co/TqCYNUO62Q"
+              },
+              {
+                "display_url": "discord.gg/XmNt8AXCEb",
+                "end": 57,
+                "expanded_url": "http://discord.gg/XmNt8AXCEb",
+                "start": 34,
+                "url": "https://t.co/LUyYiEXLXn"
+              },
+              {
+                "display_url": "ngl.link/oyama_journal",
+                "end": 85,
+                "expanded_url": "https://ngl.link/oyama_journal",
+                "start": 62,
+                "url": "https://t.co/Sfk3xJ2Br8"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.odyama.top",
+                "end": 23,
+                "expanded_url": "https://blog.odyama.top/",
+                "start": 0,
+                "url": "https://t.co/7rmJhatJJc"
+              }
+            ]
+          }
+        },
+        "id": "2031216746502533120",
+        "is_identity_verified": false,
+        "location": "每个oder的心中",
+        "most_recent_tweet_id": "2134306482992959646",
+        "name": "+.Oyama Journal.+",
+        "pinned_tweet_id": "2126488290450972784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2031216746502533120/1795957147",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129517972670849026/DkxaB0pO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5814,
+          "following_count": 7500,
+          "like_count": 2115,
+          "listed_count": 7,
+          "media_count": 95,
+          "tweet_count": 2091
+        },
+        "url": "https://t.co/7rmJhatJJc",
+        "username": "Oyama_Journal",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
